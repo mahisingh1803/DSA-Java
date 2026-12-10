@@ -1,2 +1,2 @@
 # DSA-Java
-Java solutions to Leetcode DSA problems
+Java solutions to DSA problems
